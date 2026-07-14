@@ -13,7 +13,7 @@ teams = ["Sunrisers Hyderabad",
     "Kolkata Knight Riders",
     "Punjab Kings",
     "Rajasthan Royals",
-    "Lucknnow Super Giants"]
+    "Lucknow Super Giants"]
 
 # declaring the venues
 
