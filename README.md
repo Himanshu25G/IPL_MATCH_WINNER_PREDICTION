@@ -2,6 +2,9 @@
 
 A machine learning project that predicts the **live win probability** of an IPL team during the second innings of a match, based on the current match situation — target, score, overs, and wickets. Trained on real historical IPL data (`matches.csv` + `deliveries.csv`) and deployed as an interactive **Streamlit** app.
 
+live link= https://ipl-match-winner-prediction.streamlit.app/
+
+
 ---
 
 ## 🚀 Overview
